@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gâu Gâu Corner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Gâu Gâu Corner</h1>
+    <nav>
+      <a href="#about">Giới thiệu</a>
+      <a href="#pricing">Bảng giá</a>
+      <a href="#booking">Đặt lịch</a>
+      <a href="#suggestion">Gợi ý dịch vụ</a>
+      <a href="#report">Thống kê</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Giới thiệu -->
+    <section id="about">
+      <h2>Giới thiệu Gâu Gâu Corner</h2>
+      <h3>Mục tiêu</h3>
+      <p><strong>Ngắn hạn:</strong> Hoàn thiện quy trình chăm sóc thú cưng tại cửa hàng đầu tiên trong 6–12 tháng.</p>
+      <p><strong>Dài hạn:</strong> Phát triển chuỗi cửa hàng toàn quốc, xây dựng hệ thống quản lý hiện đại và mở rộng linh hoạt.</p>
+      <h3>Sứ mệnh</h3>
+      <p>Đem đến môi trường chăm sóc an toàn – tận tâm – chuyên nghiệp, hướng tới sức khỏe và hạnh phúc lâu dài của vật nuôi.</p>
+      <h3>Tầm nhìn</h3>
+      <p>Trở thành chuỗi dịch vụ chăm sóc và khách sạn thú cưng hàng đầu tại Việt Nam, ứng dụng công nghệ hiện đại để nâng cao trải nghiệm.</p>
+    </section>
+
+    <!-- MIS: Bảng giá -->
+    <section id="pricing">
+      <h2>Bảng giá dịch vụ</h2>
+      <div class="card">
+        <h3>Combo Tắm - 100K</h3>
+        <ul>
+          <li>8 bước chăm sóc</li>
+          <li>Kiểm tra lông, tắm, sấy, vệ sinh tai mắt móng</li>
+          <li>Massage, xịt nước hoa, dưỡng lông</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Combo Cao Tắm - 150K</h3>
+        <ul>
+          <li>9 bước chăm sóc + Tạo kiểu lông</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Combo Cắt Tỉa - 250K</h3>
+        <ul>
+          <li>10 bước chăm sóc + Cạo lông chân bụng</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TPS: Đặt lịch -->
+    <section id="booking">
+      <h2>Đặt lịch dịch vụ</h2>
+      <form id="bookingForm">
+        <label>Dịch vụ:</label>
+        <select required>
+          <option value="">--Chọn--</option>
+          <option>Combo Tắm</option>
+          <option>Combo Cao Tắm</option>
+          <option>Combo Cắt Tỉa</option>
+        </select>
+        <label>Ngày:</label>
+        <input type="date" required />
+        <label>Giờ:</label>
+        <select required>
+          <option value="">--Chọn--</option>
+          <option>09:00</option>
+          <option>11:00</option>
+          <option>14:00</option>
+          <option>16:00</option>
+        </select>
+        <label>Họ tên:</label>
+        <input type="text" required />
+        <label>Số điện thoại:</label>
+        <input type="tel" required />
+        <button type="submit">Gửi yêu cầu</button>
+      </form>
+    </section>
+
+    <!-- DSS: Gợi ý dịch vụ -->
+    <section id="suggestion">
+      <h2>Gợi ý dịch vụ</h2>
+      <label>Loại thú cưng:</label>
+      <select id="petType">
+        <option value="">--Chọn--</option>
+        <option value="dog">Chó</option>
+        <option value="cat">Mèo</option>
+      </select>
+      <label>Loại lông:</label>
+      <select id="furType">
+        <option value="">--Chọn--</option>
+        <option value="short">Ngắn</option>
+        <option value="long">Dài</option>
+      </select>
+      <button onclick="suggestService()">Gợi ý</button>
+      <p id="result"></p>
+    </section>
+
+    <!-- ESS: Thống kê -->
+    <section id="report">
+      <h2>Thống kê đơn đặt lịch</h2>
+      <canvas id="bookingChart" width="400" height="200"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Gâu Gâu Corner</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
